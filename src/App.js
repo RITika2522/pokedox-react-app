@@ -102,7 +102,7 @@ function App() {
       <header className="navbar" style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1.5rem 2vw', background: 'linear-gradient(90deg, #ef5350 60%, #3b4cca 100%)', color: 'white', boxShadow: '0 2px 8px rgba(60,64,198,0.08)', position: 'sticky', top: 0, zIndex: 10}}>
         <h1 style={{margin: 0, fontSize: '2.4rem', fontWeight: 800, letterSpacing: '2px', textShadow: '0 2px 8px #3b4cca44', flex: '0 0 auto'}}>Pokedox</h1>
         <nav style={{display: 'flex', gap: '1.2rem', alignItems: 'center', flex: '1 1 auto', justifyContent: 'center'}}>
-          <a href="#" className="nav-link" onClick={e => {e.preventDefault(); setTypeFilter("");}}>Home</a>
+          <a href="#" className="nav-link" onClick={e => {e.preventDefault(); setTypeFilter(""); setSearchTerm(""); setPage(1);}}>Home</a>
           <a href="#" className="nav-link fire-link" onClick={e => {e.preventDefault(); setTypeFilter('fire');}}>Fire</a>
           <a href="#" className="nav-link water-link" onClick={e => {e.preventDefault(); setTypeFilter('water');}}>Water</a>
           <a href="#" className="nav-link grass-link" onClick={e => {e.preventDefault(); setTypeFilter('grass');}}>Grass</a>
